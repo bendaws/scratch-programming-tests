@@ -1,0 +1,1 @@
+print("test1");wait(1);print("test2");wait(2);print("end");exit(0)

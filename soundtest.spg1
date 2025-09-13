@@ -1,0 +1,1 @@
+print("trying alert1");sound("alert1");wait(2);print("trying wind");sound("wind");wait(2);print("trying short");sound("short");wait(2);print("trying deny");sound("deny");wait(2);exit(0)
